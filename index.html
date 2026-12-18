@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Felix Owusu-Ansah | Computer Engineering student</title>
+  <meta name="description" content="Portfolio of Owusu-Ansah Agyemang Felix, a first-year Computer Engineering student who builds with circuits and code.">
+  <script>try{var t=localStorage.getItem("theme");if(t){document.documentElement.dataset.theme=t}}catch(e){}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Felix<span>.</span>Owusu-Ansah</a>
+      <div class="header-actions">
+        <nav aria-label="Main">
+          <ul class="nav-list" id="nav-list">
+            <li><a href="index.html" aria-current="page">Home</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+        <button class="icon-btn" id="theme-toggle" type="button" aria-pressed="false">Light mode</button>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-list">Menu</button>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="kicker">First-year Computer Engineering student</p>
+          <h1>I like knowing how things work, from circuits to code.</h1>
+          <p class="full-name">Owusu-Ansah Agyemang Felix</p>
+          <p class="lede">I'm learning to build both sides of a computer: the hardware that runs it and the software that tells it what to do.</p>
+          <div class="btn-row">
+            <a class="btn btn--primary" href="projects.html">See my projects</a>
+            <a class="btn btn--ghost" href="contact.html">Get in touch</a>
+          </div>
+        </div>
+        <div class="hero-art">
+          <img src="images/hero-chip.svg" alt="A computer chip labelled FOA with copper circuit lines running out to its edges" width="480" height="360">
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="about-title">
+      <div class="container">
+        <div class="section-head"><h2 id="about-title">About me</h2></div>
+        <div class="two-col">
+          <div>
+            <p>I'm a first-year Computer Engineering student. I got into this field because I wanted to understand what happens between pressing a key and seeing something on the screen.</p>
+            <p>Right now I'm learning programming, digital logic and basic electronics, and I practise by building small projects. I'm looking for chances to team up with other students and learn from real problems.</p>
+          </div>
+          <div class="card">
+            <ul class="facts">
+              <li><span>Studying</span><span>Computer Engineering</span></li>
+              <li><span>Year</span><span>First year</span></li>
+              <li><span>Interests</span><span>Electronics, coding, problem solving</span></li>
+              <li><span>Open to</span><span>Study groups and student projects</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="skills-title">
+      <div class="container">
+        <div class="section-head"><h2 id="skills-title">What I'm learning</h2></div>
+        <div class="two-col">
+          <div class="card">
+            <h3>Hardware</h3>
+            <ul class="skill-list">
+              <li>Digital logic</li><li>Breadboard circuits</li><li>Arduino basics</li><li>Reading circuit diagrams</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Software</h3>
+            <ul class="skill-list">
+              <li>Python</li><li>C basics</li><li>HTML and CSS</li><li>JavaScript basics</li><li>Git and GitHub</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="featured-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="featured-title">Recent projects</h2>
+          <a href="projects.html">View all projects</a>
+        </div>
+        <div class="project-grid">
+        <article class="project" data-type="hardware">
+          <img src="images/proj-led.svg" alt="A breadboard with a resistor and a glowing orange LED" width="320" height="240" loading="lazy">
+          <div class="project-body">
+            <span class="tag">Hardware</span>
+            <h3>Blinking LED circuit</h3>
+            <p>My first circuit. An LED that blinks on a timer, built on a breadboard.</p>
+            <p class="tools">Arduino, LED, resistor</p>
+          </div>
+        </article>
+        <article class="project" data-type="software">
+          <img src="images/proj-python.svg" alt="A terminal window showing a number guessing game" width="320" height="240" loading="lazy">
+          <div class="project-body">
+            <span class="tag">Software</span>
+            <h3>Number guessing game</h3>
+            <p>A game where the computer picks a number and you guess it, with hints after each try.</p>
+            <p class="tools">Python</p>
+          </div>
+        </article>
+        <article class="project" data-type="software">
+          <img src="images/proj-web.svg" alt="A simple web page with a heading, text and a button" width="320" height="240" loading="lazy">
+          <div class="project-body">
+            <span class="tag">Software</span>
+            <h3>My first web page</h3>
+            <p>A small page about me, built to practise HTML and CSS.</p>
+            <p class="tools">HTML, CSS</p>
+          </div>
+        </article>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year">2026</span> Owusu-Ansah Agyemang Felix</p>
+      <p>Call or WhatsApp: <a href="tel:+233536235201">0536 235 201</a></p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

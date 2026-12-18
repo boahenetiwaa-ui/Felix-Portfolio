@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects | Felix Owusu-Ansah</title>
+  <meta name="description" content="Hardware and software projects by Felix Owusu-Ansah, a first-year Computer Engineering student.">
+  <script>try{var t=localStorage.getItem("theme");if(t){document.documentElement.dataset.theme=t}}catch(e){}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Felix<span>.</span>Owusu-Ansah</a>
+      <div class="header-actions">
+        <nav aria-label="Main">
+          <ul class="nav-list" id="nav-list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="projects.html" aria-current="page">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+        <button class="icon-btn" id="theme-toggle" type="button" aria-pressed="false">Light mode</button>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-list">Menu</button>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    <section class="page-title">
+      <div class="container">
+        <h1>Projects</h1>
+        <p>Small builds I've made while learning. Filter by hardware or software.</p>
+      </div>
+    </section>
+    <section class="section" style="padding-top:1rem" aria-label="Project list">
+      <div class="container">
+        <div class="filters" role="group" aria-label="Filter projects by type">
+          <button class="chip" type="button" data-filter="all" aria-pressed="true">All</button>
+          <button class="chip" type="button" data-filter="hardware" aria-pressed="false">Hardware</button>
+          <button class="chip" type="button" data-filter="software" aria-pressed="false">Software</button>
+        </div>
+        <p class="count" id="result-count" role="status" aria-live="polite">6 projects shown</p>
+        <div class="project-grid" id="project-grid">
+        <article class="project" data-type="hardware">
+          <img src="images/proj-led.svg" alt="A breadboard with a resistor and a glowing orange LED" width="320" height="240" loading="lazy">
+          <div class="project-body">
+            <span class="tag">Hardware</span>
+            <h3>Blinking LED circuit</h3>
+            <p>My first circuit. An LED that blinks on a timer, built on a breadboard.</p>
+            <p class="tools">Arduino, LED, resistor</p>
+          </div>
+        </article>
+        <article class="project" data-type="hardware">
+          <img src="images/proj-traffic.svg" alt="A traffic light with red, orange and green lamps" width="320" height="240" loading="lazy">
+          <div class="project-body">
+            <span class="tag">Hardware</span>
+            <h3>Traffic light model</h3>
+            <p>Three LEDs that change in order like a real traffic light.</p>
+            <p class="tools">Arduino, LEDs, breadboard</p>
+          </div>
+        </article>
+        <article class="project" data-type="hardware">
+          <img src="images/proj-logic.svg" alt="An AND logic gate with two inputs and one output" width="320" height="240" loading="lazy">
+          <div class="project-body">
+            <span class="tag">Hardware</span>
+            <h3>Logic gate practice</h3>
+            <p>Truth tables for AND, OR and NOT gates, tested with switches and an LED.</p>
+            <p class="tools">Digital logic, breadboard</p>
+          </div>
+        </article>
+        <article class="project" data-type="software">
+          <img src="images/proj-python.svg" alt="A terminal window showing a number guessing game" width="320" height="240" loading="lazy">
+          <div class="project-body">
+            <span class="tag">Software</span>
+            <h3>Number guessing game</h3>
+            <p>A game where the computer picks a number and you guess it, with hints after each try.</p>
+            <p class="tools">Python</p>
+          </div>
+        </article>
+        <article class="project" data-type="software">
+          <img src="images/proj-budget.svg" alt="A calculator showing the number 250.00" width="320" height="240" loading="lazy">
+          <div class="project-body">
+            <span class="tag">Software</span>
+            <h3>Budget calculator</h3>
+            <p>Add up your spending and see what is left from your allowance.</p>
+            <p class="tools">JavaScript</p>
+          </div>
+        </article>
+        <article class="project" data-type="software">
+          <img src="images/proj-web.svg" alt="A simple web page with a heading, text and a button" width="320" height="240" loading="lazy">
+          <div class="project-body">
+            <span class="tag">Software</span>
+            <h3>My first web page</h3>
+            <p>A small page about me, built to practise HTML and CSS.</p>
+            <p class="tools">HTML, CSS</p>
+          </div>
+        </article>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year">2026</span> Owusu-Ansah Agyemang Felix</p>
+      <p>Call or WhatsApp: <a href="tel:+233536235201">0536 235 201</a></p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
